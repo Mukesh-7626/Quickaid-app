@@ -1,53 +1,74 @@
-# QuickAid — SOS & Emergency Companion
+# 🚑 Smart Medical Emergency Assistance Platform
 
-A fast, offline-first emergency web app (PWA) designed to help during critical moments with zero login required.
+### An Integrated Medical Emergency, Ambulance & Healthcare Financial Support Platform
 
-## Features
+## 📌 Project Overview
 
-- **Emergency SOS Command Center** — One-tap SOS with 7 emergency types, slide-to-confirm, cancelable 3-second safety countdown, direct `108` / `112` dialers, and live status indicators.
-- **Exact Location System** — Fresh high-accuracy GPS (`maximumAge: 0`), continuous live tracking (`watchPosition`), automatic street address lookup (OpenStreetMap Nominatim), accuracy badges, and a manual street/pincode search & coordinate picker.
-- **Multi-Channel Family Alerts** — Send pre-filled emergency messages (address, coordinates, Google Maps link, and optional blood group/allergies) via **WhatsApp**, **SMS** (mobile), **Email**, **Copy/Share**, or an optional custom **Webhook URL**, with a per-contact **Mark sent** tracker.
-- **Offline First-Aid Guides + 110 BPM CPR Metronome** — 9 searchable emergency guides (CPR, Choking, Severe Bleeding, Heart Attack, Stroke FAST, Burns, Seizure, Snake Bite, Fainting) with interactive checklists, voice read-aloud, and live audio/visual CPR rhythm metronome.
-- **Nearby Hospitals Finder** — Guest-unlocked interactive **Offline Radar Map** + toggleable **Live OpenStreetMap** embed, auto-fetching real hospitals via OpenStreetMap Overpass API with offline sample fallback, search, capability & radius filters, and Google Maps directions.
-- **Ambulance Assistance** — Direct `108` / `112` call cards, nearby Google Maps search, and a clearly labeled demo dispatch tracker.
-- **Medical ICE Card & Backup** — Printable/copyable In Case of Emergency (ICE) card with blood group, allergies, conditions, medications, doctor, primary contact, and insurance policy, plus **Export / Import JSON backup**.
-- **Emergency Toolkit** — Audible Web Audio siren, full-screen strobe signal (respects Reduce Motion), and quick copy SOS text.
-- **Accessibility & Multi-Language** — **English (`EN`)**, **Tamil (`தமிழ்`)**, and **Hindi (`हिंदी`)**, **Dark Mode**, Larger Text, High Contrast, Reduce Motion, Spoken Guidance, Voice Commands, and keyboard shortcuts (`Alt+S` SOS, `Alt+A` Alert Family, `Alt+L` Location, `Alt+D` Dark Mode, `Ctrl/Cmd+K` Quick Actions).
-- **Emergency History** — Event stats, search, filter pills, and CSV export.
+Smart Medical Emergency Assistance is a digital platform designed to help people during medical emergencies. It addresses common challenges such as finding available ambulances, identifying suitable nearby hospitals, sharing emergency locations, and notifying family members.
 
-## Run Locally
+The platform also helps users understand their health insurance benefits and discover suitable government healthcare schemes and financial assistance.
 
-No build step or Node.js required:
+It aims to make emergency medical services more accessible, faster, and easier through a single integrated platform.
 
-```bash
-python -m http.server 8765
-```
+---
 
-Then open `http://127.0.0.1:8765/`.
+## 🚨 Problem Statement
 
-## Publish to GitHub Pages (Free HTTPS Hosting)
+During medical emergencies, every second matters. However, people often struggle to find available ambulances, identify suitable nearby hospitals, communicate their exact location, and inform family members.
 
-> HTTPS is required on mobile phones for live GPS, Service Worker offline caching, and Web Share API.
+Additionally, many people are unaware of available health insurance benefits and government financial assistance schemes. These challenges can create delays and additional difficulties during critical situations.
 
-### Option A — GitHub Web UI (No install needed)
-1. Sign in at [github.com](https://github.com) and click **New repository** (e.g., `quickaid-emergency-companion`, Public).
-2. Click **uploading an existing file** and drag all files/folders from this project (`index.html`, `styles.css`, `manifest.json`, `sw.js`, `README.md`, `.nojekyll`, `js/`, `.github/`).
-3. Commit to the `main` branch.
-4. Go to **Settings → Pages → Build and deployment → Source → GitHub Actions** (or **Deploy from a branch → `main` / `/ (root)`**).
-5. Your app will be live at `https://<your-username>.github.io/quickaid-emergency-companion/`.
+There is a need for a centralized digital platform that simplifies emergency coordination and provides access to essential healthcare and financial assistance information.
 
-### Option B — Git CLI (After installing Git)
-```bash
-git init
-git add .
-git commit -m "Initial commit: QuickAid v6"
-git branch -M main
-git remote add origin https://github.com/<your-username>/quickaid-emergency-companion.git
-git push -u origin main
-```
+**Our proposed platform addresses these challenges by bringing essential medical emergency services together in one place.**
 
-## Notes & Safety Disclaimer
+---
 
-- Browsers cannot silently auto-send carrier SMS without a backend gateway. Use **WhatsApp**, **SMS** (on mobile), **Email**, or configure an optional **Auto-Alert Webhook URL** in **Profile**.
-- QuickAid cannot verify real-time hospital bed, ICU, or doctor availability. Always call **`108`** or **`112`** in life-threatening emergencies.
-- All user data (contacts, medical profile, history) is stored locally in your browser's `localStorage` and never sent to any QuickAid server.
+## 💡 Proposed Solution
+
+The Medical Emergency Assistance Platform provides a user-friendly digital solution to simplify emergency healthcare coordination.
+
+The platform helps users locate ambulance services, find nearby hospitals, share real-time locations, notify emergency contacts, and access information about insurance and government healthcare schemes.
+
+The proposed solution focuses on:
+
+- Providing quick access to ambulance services.
+- Identifying suitable nearby hospitals.
+- Sharing real-time emergency locations.
+- Notifying registered family members.
+- Providing health insurance information and claim guidance.
+- Identifying suitable government healthcare schemes.
+- Reducing delays in emergency coordination.
+
+---
+
+## ✨ Key Features
+
+- 🚑 **Ambulance Finder:** Helps users locate and request nearby ambulance services.
+- 🏥 **Hospital Finder:** Identifies nearby hospitals and available medical facilities.
+- 📍 **Live Location Sharing:** Shares the patient's location with emergency contacts and responders.
+- 📞 **Emergency Notification:** Alerts registered family members during emergencies.
+- 🛡️ **Insurance Assistance:** Provides insurance eligibility information and claim guidance.
+- 🏛️ **Government Scheme Finder:** Helps users discover suitable healthcare schemes.
+- 📊 **Interactive Dashboard:** Provides a simple interface to access emergency services.
+- 🌐 **User-Friendly Platform:** Makes emergency assistance accessible and convenient.
+
+---
+
+## 🌍 Sustainable Development Goals (SDGs)
+
+### SDG 3 – Good Health and Well-Being
+
+Our project supports **United Nations Sustainable Development Goal 3 – Good Health and Well-Being**.
+
+It aims to improve access to emergency healthcare services and promote timely medical assistance.
+
+### Contribution Towards SDG 3
+
+1. 🚑 **Emergency Healthcare:** Improves access to ambulance services.
+2. 🏥 **Healthcare Accessibility:** Helps people identify suitable nearby hospitals.
+3. 📍 **Emergency Coordination:** Supports faster communication and location sharing.
+4. 🛡️ **Financial Healthcare Support:** Creates awareness about insurance and government healthcare schemes.
+5. ❤️ **Public Well-Being:** Promotes accessible and timely emergency assistance.
+
+**Our Goal:** To make emergency healthcare assistance faster, smarter, and more accessible through technology.
